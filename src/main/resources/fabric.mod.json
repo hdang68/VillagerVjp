@@ -1,0 +1,33 @@
+{
+	"schemaVersion": 1,
+	"id": "villagervjp",
+	"version": "${version}",
+	"name": "VillagerVjp",
+	"description": "Mod làm lại dân làng: thêm nghề Knight, điểm thiện cảm, hội thoại JSON theo tính cách, máng ăn và trộn bình thuốc.",
+	"authors": [
+		"Brynden"
+	],
+	"contact": {
+		"homepage": "https://hdang68.github.io/game-portfolio/",
+		"sources": "https://github.com/hdang68/VillagerVjp"
+	},
+	"license": "CC0-1.0",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"MOD.VillagerModMain"
+		],
+		"client": [
+			"villagermod.VillagerModClient"
+		]
+	},
+	"mixins": [
+		"villagervjp.mixins.json"
+	],
+	"depends": {
+		"fabricloader": ">=0.17.2",
+		"minecraft": "~1.21.1",
+		"java": ">=21",
+		"fabric-api": "*"
+	}
+}

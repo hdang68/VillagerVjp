@@ -1,0 +1,103 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/bravery.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE001"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/dexterous.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE002"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/dull.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE003"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/generosity.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE004"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/feckless.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE005"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/genius.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE006"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/hard_working.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE007"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/intelligent.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE008"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/robust.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE009"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/stingy.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE00A"
+      ]
+    },
+    {
+      "type": "bitmap",
+      "file": "villagervjp:font/swift.png",
+      "ascent": 8,
+      "height": 19,
+      "chars": [
+        "\uE00B"
+      ]
+    }
+  ]
+}

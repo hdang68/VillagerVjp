@@ -1,0 +1,20 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "villagervjp:item/large_flask_empty"
+  },
+  "overrides": [
+    {
+      "predicate": { "villagervjp:fill_level": 0.1 },
+      "model": "villagervjp:item/large_flask_level_1"
+    },
+    {
+      "predicate": { "villagervjp:fill_level": 0.5 },
+      "model": "villagervjp:item/large_flask_level_2"
+    },
+    {
+      "predicate": { "villagervjp:fill_level": 0.9 },
+      "model": "villagervjp:item/large_flask_level_3"
+    }
+  ]
+}

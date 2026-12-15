@@ -1,0 +1,38 @@
+{
+	"required": true,
+	"package": "villagermod.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"VillagerVjp",
+		"VillagerPathfindingMixin",
+		"IronGolemFriendlyFireMixin",
+		"VillagerNameMixin",
+		"VillagerEntityMixin",
+		"VillagerEntityRendererMixin",
+		"IronGolemEntityRendererMixin",
+		"IronGolemEntityMixin",
+		"LivingEntityMixin",
+		"MerchantInventoryMixin",
+		"MerchantScreenMixin",
+		"ScreenAccessor",
+		"AnimalEntityMixin",
+		"BrewingStandAccessor",
+		"BrewingStandMixin",
+		"BrewingStandIngredientSlotMixin",
+		"BrewingStandFuelSlotMixin",
+		"PanicTaskMixin",
+		"PointOfInterestStorageMixin",
+		"ServerWorldMixin"
+	],
+	"client": [
+		"VillagerEntityRendererMixin",
+		"ItemRendererMixin",
+		"BipedEntityModelMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

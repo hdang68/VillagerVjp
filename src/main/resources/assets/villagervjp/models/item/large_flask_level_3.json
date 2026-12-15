@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "villagervjp:item/large_flask_empty",
+    "layer1": "villagervjp:item/fluid_level_3_white"
+  }
+}
